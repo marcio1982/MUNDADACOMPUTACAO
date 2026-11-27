@@ -1,21 +1,15 @@
-# Mundo da Computação — página de download
+# Mundo da Computação — Site de download 123
 
-Site estático pronto para GitHub Pages.
+## Publicar o APK grande (166 MB) sem colocar no repositório
 
-## Antes de publicar
+1. Crie o repositório `mundo-da-computacao` no GitHub.
+2. Publique os arquivos do site (index.html, assets/ e .nojekyll) no branch `main`. Não inclua o APK no repositório.
+3. No repositório, abra **Releases → Create a new release**.
+4. Crie uma tag, por exemplo `v1.0.0`, e título `Mundo da Computação v1`.
+5. Anexe o APK com este nome: `Mundo-da-Computacao-v1-release.apk` (nome sem acentos, recomendado).
+6. Publique a release.
+7. Ative GitHub Pages em **Settings → Pages → Deploy from a branch → main / root**.
 
-Adicione à raiz deste projeto o APK com o nome exato:
-`Mundo da Computação-v1-release.apk`
+O botão no site aponta para o asset da última release: `https://github.com/marcio1982/mundo-da-computacao/releases/latest/download/Mundo%20da%20Computacao-v1-release.apk`.
 
-O botão **Baixar aplicativo** já aponta para esse nome. O APK não está incluído neste pacote porque ainda não foi anexado nesta conversa.
-
-## Publicar no GitHub Pages
-
-1. Crie um repositório público no GitHub (por exemplo, `mundo-da-computacao-download`).
-2. Envie `index.html`, `.nojekyll`, a pasta `assets/`, `README.md` e o APK.
-3. Abra **Settings → Pages**.
-4. Em **Build and deployment**, selecione **Deploy from a branch**.
-5. Escolha `main` e `/ (root)`, depois **Save**.
-6. Após a publicação, o endereço será semelhante a `https://SEU-USUARIO.github.io/mundo-da-computacao-download/`.
-
-O endereço final depende do usuário e do nome do repositório.
+Se seu repositório usar outro nome/usuário, edite o link do botão no `index.html`.
