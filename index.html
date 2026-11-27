@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#0b7890">
+<title>Mundo da Computação | Download</title>
+<style>
+:root{--blue:#087f98;--dark:#17384b;--mint:#e2f4f4;--bg:#f5f5ef}
+*{box-sizing:border-box}
+body{margin:0;font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif;color:var(--dark);background:radial-gradient(circle at 85% 15%,#d8eeee 0,transparent 30%),var(--bg)}
+.wrap{width:min(1080px,92%);margin:auto}
+header{padding:24px 0;display:flex;align-items:center;justify-content:space-between}
+.brand{font-weight:800;font-size:1.1rem;letter-spacing:-.04em}
+.brand span{color:var(--blue)}
+.tag{font-size:.85rem;border:1px solid #b9d9df;border-radius:99px;padding:8px 13px;color:var(--blue)}
+main{display:grid;grid-template-columns:1.05fr .95fr;gap:44px;align-items:center;padding:44px 0 60px}
+.kicker{text-transform:uppercase;letter-spacing:.18em;font-size:.75rem;color:var(--blue);font-weight:700}
+h1{font-size:clamp(2.5rem,6vw,4.6rem);line-height:1.03;letter-spacing:-.055em;margin:14px 0}
+h1 span{color:var(--blue)}
+.lead{font-size:1.1rem;line-height:1.75;max-width:530px;color:#456273}
+.actions{display:flex;flex-wrap:wrap;gap:12px;margin:28px 0}
+.btn{display:inline-flex;align-items:center;justify-content:center;text-decoration:none;padding:15px 23px;border-radius:999px;font-weight:700;transition:.2s}
+.primary{background:linear-gradient(120deg,#168da0,#086a81);color:white;box-shadow:0 10px 24px #087f9825}
+.primary:hover{transform:translateY(-2px);box-shadow:0 14px 30px #087f9838}
+.secondary{color:var(--dark);background:#fff;border:1px solid #d7e5e6}
+.details{display:flex;gap:24px;flex-wrap:wrap;margin-top:22px;font-size:.9rem;color:#58707e}
+.preview{background:#fff;border:1px solid #dce7e5;border-radius:26px;padding:12px;box-shadow:0 25px 70px #214a5b18;overflow:hidden}
+.preview img{display:block;width:100%;border-radius:16px}
+.features{display:grid;grid-template-columns:repeat(3,1fr);gap:15px;padding-bottom:56px}
+.feature{background:#fff;border:1px solid #dce7e5;border-radius:18px;padding:22px}
+.feature .icon{width:42px;height:42px;border-radius:13px;background:var(--mint);display:grid;place-items:center;color:var(--blue);font-size:1.2rem;margin-bottom:12px}
+.feature h3{margin:0 0 7px}
+.feature p{margin:0;color:#607582;line-height:1.55;font-size:.93rem}
+footer{text-align:center;border-top:1px solid #dbe5e3;padding:22px 0;color:#71818b;font-size:.85rem}
+@media(max-width:760px){main{grid-template-columns:1fr;padding:26px 0 40px;gap:28px}.preview{max-width:620px;margin:auto}h1{font-size:3.1rem}.features{grid-template-columns:1fr}.tag{display:none}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header><div class="brand">Mundo da <span>Computação</span></div><div class="tag">Aplicativo para Android</div></header>
+<main>
+<section>
+<div class="kicker">Aprenda de um jeito simples</div>
+<h1>Computação.<br><span>Do seu jeito.</span></h1>
+<p class="lead">Explore os conceitos essenciais da computação com uma experiência visual, simples e interativa. Conheça hardware, software, dados e algoritmos.</p>
+<div class="actions">
+<a class="btn primary" href="Mundo da Computação-v1-release.apk" download>⬇&nbsp; Baixar aplicativo</a>
+<a class="btn secondary" href="#sobre">Conhecer o app</a>
+</div>
+<div class="details"><span>📱 Android</span><span>📦 APK</span><span>🆓 Download gratuito</span></div>
+</section>
+<div class="preview"><img src="assets/preview.png" alt="Prévia das telas do aplicativo Mundo da Computação"></div>
+</main>
+<section class="features" id="sobre">
+<div class="feature"><div class="icon">▣</div><h3>Hardware</h3><p>Entenda os componentes físicos que fazem o computador funcionar.</p></div>
+<div class="feature"><div class="icon">⌘</div><h3>Software</h3><p>Descubra como programas e sistemas transformam ideias em ações.</p></div>
+<div class="feature"><div class="icon">⇄</div><h3>Conceitos conectados</h3><p>Aprenda como hardware, software, dados e algoritmos trabalham juntos.</p></div>
+</section>
+<footer>© Mundo da Computação · Para começar, baixe o aplicativo no seu dispositivo.</footer>
+</div>
+</body>
+</html>

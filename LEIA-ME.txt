@@ -1,0 +1,13 @@
+SITE DE DOWNLOAD - MUNDO DA COMPUTAÇÃO
+
+1. Coloque o arquivo de instalação Android do app nesta pasta.
+2. Renomeie o APK para: app.apk
+3. Abra index.html para testar localmente.
+4. Para publicar grátis no GitHub Pages:
+   - Crie um repositório público.
+   - Envie index.html, a pasta assets e app.apk.
+   - Vá em Settings > Pages e selecione Deploy from a branch (main / root).
+   - Aguarde a publicação.
+
+O botão "Baixar aplicativo" aponta para app.apk.
+Se seu aplicativo for outro formato, altere o link no index.html.
